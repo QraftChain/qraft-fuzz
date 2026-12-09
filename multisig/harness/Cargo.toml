@@ -1,0 +1,14 @@
+[package]
+name = "harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+litesvm = "=0.6.1"
+solana-sdk = "2.2"
+slh-dsa = "0.2.0"
+rand = "0.8"
+bincode = "1"
+
+[profile.release]
+opt-level = 3
